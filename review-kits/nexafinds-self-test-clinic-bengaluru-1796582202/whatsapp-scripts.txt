@@ -1,0 +1,22 @@
+NexaFinds Review + Referral Kit Scripts for NexaFinds Self Test Clinic
+
+1. Post-visit WhatsApp message
+Hi, thank you for visiting NexaFinds Self Test Clinic. If you had a good experience, your honest review helps other people choose us with confidence. You can use this link: https://abhishek293982.github.io/growth-previews/review-kits/nexafinds-self-test-clinic-bengaluru-1796582202/
+
+If there is anything we should improve, you can also share private feedback from the same page.
+
+2. Reception desk line
+Before you leave, could you scan this QR and share honest feedback about your visit? It helps us improve and helps other customers choose confidently.
+
+3. Gentle reminder
+Hi, this is a quick reminder from NexaFinds Self Test Clinic. If your experience was good, your honest review would really help us. Here is the link: https://abhishek293982.github.io/growth-previews/review-kits/nexafinds-self-test-clinic-bengaluru-1796582202/
+
+4. Referral message
+If you know someone who may need our service, you can share this page with them: https://abhishek293982.github.io/growth-previews/review-kits/nexafinds-self-test-clinic-bengaluru-1796582202/
+
+Compliance rules:
+- Do not ask for 5-star reviews.
+- Do not offer discounts or rewards for reviews.
+- Do not create fake reviews.
+- Do not pressure customers.
+- Keep public review and private feedback options available.
